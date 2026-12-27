@@ -76,11 +76,20 @@ habits      = ["Browsing Bilibili", "Late-night gaming", "Occasional chaotic shi
 
 ---
 
+
+<div align="center">
+  
+![:MRWind999](https://count.getloli.com/@MRWind999?theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto&prefix=0)
+
+</div>
+
 <div align="center">
 
 <sub>// すべてが無意味に思えるときこそ、歩いてきた道を振り返ってみよう。</sub>
 
 </div>
+
+
 
 <!--
 **MRWind999/MRWind999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
