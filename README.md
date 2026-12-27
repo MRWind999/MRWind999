@@ -50,7 +50,6 @@ habits      = ["Browsing Bilibili", "Late-night gaming", "Occasional chaotic shi
 
 ![Vue.js](https://img.shields.io/badge/Vue.js-18181b?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
 ![Java](https://img.shields.io/badge/Java-18181b?style=flat-square&logo=openjdk&logoColor=ED8B00)
-![Rust](https://img.shields.io/badge/Rust-18181b?style=flat-square&logo=rust&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker&logoColor=2496ED)
 ![Linux](https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux&logoColor=FCC624)
 ![Git](https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git&logoColor=F05032)
