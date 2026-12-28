@@ -28,7 +28,7 @@ site        = "https://mrwind.top"
 
 [current_focus]
 learning    = ["Vue.js", "Backend Fundamentals", "AI-Assisted Dev (Vibe Coding)"]
-maintaining = ["Minecraft Server", "Self-hosted Blog (Self-hosted Blog (built with Mix Space + Yohaku))"]
+maintaining = ["Minecraft Server", "Self-hosted Blog (built with Mix Space + Yohaku)"]
 
 [off_duty]
 games       = ["Minecraft", "Rhythm Games", "Arknights", "Battlefield"]
